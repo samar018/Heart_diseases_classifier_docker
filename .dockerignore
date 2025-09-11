@@ -1,0 +1,7 @@
+# env/
+# model/
+# data/
+# __pycache__/
+# *.pyc
+# .vscode/
+# .idea/

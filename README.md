@@ -193,5 +193,3 @@ pip install matplotlib
 ```bash
 pip freeze > requirements.txt
 ```
-
-- README.md must be maintained manually; automatic updates are not supported.
