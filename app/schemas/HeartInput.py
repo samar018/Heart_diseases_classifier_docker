@@ -14,3 +14,7 @@ class HeartInput(BaseModel):
     slope: int
     ca: int
     thal: int
+
+
+class predictionOutput(BaseModel):
+    prediction: int
